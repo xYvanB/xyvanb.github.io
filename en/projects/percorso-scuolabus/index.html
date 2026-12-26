@@ -1,0 +1,133 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" type="image/png" href="/icon-192.png" sizes="192x192"><link rel="icon" type="image/x-icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#0a0a0f"><meta name="generator" content="Astro v7.4.2"><title>Percorso Scuolabus — Yvan Bonci</title><meta name="description" content="A web app that works out school bus routes from an Excel file, built to help my local council."><link rel="canonical" href="https://xyvanb.github.io/en/projects/percorso-scuolabus/"><!-- Language alternates --><link rel="alternate" hreflang="it" href="https://xyvanb.github.io/projects/percorso-scuolabus/"><link rel="alternate" hreflang="en" href="https://xyvanb.github.io/en/projects/percorso-scuolabus/"><link rel="alternate" hreflang="x-default" href="https://xyvanb.github.io/projects/percorso-scuolabus/"><!-- Open Graph --><meta property="og:type" content="website"><meta property="og:title" content="Percorso Scuolabus — Yvan Bonci"><meta property="og:description" content="A web app that works out school bus routes from an Excel file, built to help my local council."><meta property="og:url" content="https://xyvanb.github.io/en/projects/percorso-scuolabus/"><meta property="og:image" content="https://xyvanb.github.io/images/projects/percorso-scuolabus/home.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><!-- Twitter --><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Percorso Scuolabus — Yvan Bonci"><meta name="twitter:description" content="A web app that works out school bus routes from an Excel file, built to help my local council."><meta name="twitter:image" content="https://xyvanb.github.io/images/projects/percorso-scuolabus/home.png"><meta name="astro-view-transitions-enabled" content="true"><meta name="astro-view-transitions-fallback" content="animate"><script type="module" src="/_astro/ClientRouter.astro_astro_type_script_index_0_lang.BDCjmQ8c.js"></script><style>@keyframes astroFadeInOut{0%{opacity:1}to{opacity:0}}@keyframes astroFadeIn{0%{opacity:0;mix-blend-mode:plus-lighter}to{opacity:1;mix-blend-mode:plus-lighter}}@keyframes astroFadeOut{0%{opacity:1;mix-blend-mode:plus-lighter}to{opacity:0;mix-blend-mode:plus-lighter}}@keyframes astroSlideFromRight{0%{transform:translate(100%)}}@keyframes astroSlideFromLeft{0%{transform:translate(-100%)}}@keyframes astroSlideToRight{to{transform:translate(100%)}}@keyframes astroSlideToLeft{to{transform:translate(-100%)}}@media (prefers-reduced-motion){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*),[data-astro-transition-scope]{animation:none!important}}
+</style><link rel="stylesheet" href="/_astro/BaseLayout.CDEIPcbe.css"><style>.prose-portfolio h2{color:#c9a84c;margin:2rem 0 .75rem;font-family:Cinzel,Georgia,serif;font-size:1.5rem}.prose-portfolio h3{color:#e8c97a;margin:1.5rem 0 .5rem;font-family:Cinzel,Georgia,serif;font-size:1.15rem}.prose-portfolio p{margin:.75rem 0}.prose-portfolio a{color:#c9a84c;text-decoration:underline}.prose-portfolio ul{margin:.75rem 0;padding-left:1.25rem;list-style:outside}.prose-portfolio code{background:#1a1a2e;border-radius:.25rem;padding:.1rem .35rem;font-size:.9em}.prose-portfolio img{border:1px solid #c9a84c26;border-radius:.25rem;width:100%;margin-top:1.5rem}.prose-portfolio img+em{color:#c8c8d8a6;margin-top:.5rem;font-size:.85rem;display:block}.shot-carousel{margin-top:1.5rem}.shot-scroller{scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;display:flex;overflow-x:auto}.shot-scroller::-webkit-scrollbar{display:none}.shot-scroller:focus-visible{outline-offset:2px;outline:2px solid #c9a84c}.shot-slide{scroll-snap-align:start;flex:0 0 100%;min-width:100%;margin:0}.shot-frame{aspect-ratio:16/10;background:#12121e;border:1px solid #c9a84c26;border-radius:.25rem;justify-content:center;align-items:center;display:flex;overflow:hidden}.prose-portfolio .shot-frame img{object-fit:contain;border:0;border-radius:0;width:100%;height:100%;margin:0}.prose-portfolio .shot-slide figcaption{text-align:center;color:#c8c8d8a6;margin-top:.5rem;padding:0 .5rem;font-size:.85rem;font-style:italic}.shot-controls{justify-content:center;align-items:center;gap:1rem;margin-top:.75rem;display:flex}.shot-btn{color:#c9a84c;cursor:pointer;background:0 0;border:1px solid #c9a84c4d;border-radius:9999px;place-items:center;width:2.25rem;height:2.25rem;font-size:1.25rem;line-height:1;transition:background-color .15s,opacity .15s;display:grid}.shot-btn:hover:not(:disabled){background:#c9a84c1a}.shot-btn:focus-visible{outline-offset:2px;outline:2px solid #c9a84c}.shot-btn:disabled{opacity:.35;cursor:default}.shot-counter{text-align:center;font-variant-numeric:tabular-nums;color:#c8c8d8a6;min-width:3.5rem;font-size:.85rem}.shot-zoom{cursor:zoom-in;background:0 0;border:0;width:100%;height:100%;padding:0;display:block}.shot-zoom:focus-visible{outline-offset:-2px;outline:2px solid #c9a84c}.shot-lightbox{background:0 0;border:0;width:100vw;max-width:none;height:100dvh;max-height:none;margin:0;padding:0}.shot-lightbox::backdrop{background:#0a0a0ff0}.shot-lightbox[open]{place-items:center;display:grid}.prose-portfolio .shot-lb-figure{flex-direction:column;align-items:center;gap:.75rem;max-width:min(94vw,1600px);margin:0;display:flex}.prose-portfolio .shot-lb-figure img{object-fit:contain;border:1px solid #c9a84c40;border-radius:.25rem;width:auto;max-width:100%;max-height:80dvh;margin:0}.prose-portfolio .shot-lb-figure figcaption{text-align:center;color:#c8c8d8cc;margin:0;padding:0 1rem;font-size:.9rem;font-style:italic}.shot-lb-counter{font-variant-numeric:tabular-nums;color:#c8c8d8b3;font-size:.85rem;position:fixed;top:1.25rem;left:50%;transform:translate(-50%)}.shot-lightbox .shot-btn{background:#1a1a2eb3;position:fixed;top:50%;transform:translateY(-50%)}.shot-lb-prev{left:1rem}.shot-lb-next{right:1rem}.shot-lb-close{color:#c9a84c;cursor:pointer;background:#1a1a2eb3;border:1px solid #c9a84c4d;border-radius:9999px;place-items:center;width:2.25rem;height:2.25rem;font-size:1.4rem;line-height:1;display:grid;position:fixed;top:1rem;right:1rem}.shot-lb-close:hover{background:#c9a84c26}.shot-lb-close:focus-visible{outline-offset:2px;outline:2px solid #c9a84c}
+</style><style>[data-astro-transition-scope="astro-dxhjaawt-1"] { view-transition-name: project-title-en_2fpercorso-scuolabus; }@layer astro { ::view-transition-old(project-title-en_2fpercorso-scuolabus) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }::view-transition-new(project-title-en_2fpercorso-scuolabus) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back]::view-transition-old(project-title-en_2fpercorso-scuolabus) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back]::view-transition-new(project-title-en_2fpercorso-scuolabus) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; } }[data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-dxhjaawt-1"],
+			[data-astro-transition-fallback="old"][data-astro-transition-scope="astro-dxhjaawt-1"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-dxhjaawt-1"],
+			[data-astro-transition-fallback="new"][data-astro-transition-scope="astro-dxhjaawt-1"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back][data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-dxhjaawt-1"],
+			[data-astro-transition=back][data-astro-transition-fallback="old"][data-astro-transition-scope="astro-dxhjaawt-1"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back][data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-dxhjaawt-1"],
+			[data-astro-transition=back][data-astro-transition-fallback="new"][data-astro-transition-scope="astro-dxhjaawt-1"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }</style><style>[data-astro-transition-scope="astro-y7cd7uxa-2"] { view-transition-name: project-image-en_2fpercorso-scuolabus; }@layer astro { ::view-transition-old(project-image-en_2fpercorso-scuolabus) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }::view-transition-new(project-image-en_2fpercorso-scuolabus) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back]::view-transition-old(project-image-en_2fpercorso-scuolabus) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back]::view-transition-new(project-image-en_2fpercorso-scuolabus) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; } }[data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-y7cd7uxa-2"],
+			[data-astro-transition-fallback="old"][data-astro-transition-scope="astro-y7cd7uxa-2"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-y7cd7uxa-2"],
+			[data-astro-transition-fallback="new"][data-astro-transition-scope="astro-y7cd7uxa-2"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back][data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-y7cd7uxa-2"],
+			[data-astro-transition=back][data-astro-transition-fallback="old"][data-astro-transition-scope="astro-y7cd7uxa-2"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back][data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-y7cd7uxa-2"],
+			[data-astro-transition=back][data-astro-transition-fallback="new"][data-astro-transition-scope="astro-y7cd7uxa-2"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }</style></head><body class="min-h-screen bg-void font-body text-mist antialiased selection:bg-gold/30"><a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-stone focus:px-4 focus:py-2 focus:text-gold focus:outline-hidden focus:ring-2 focus:ring-gold">Skip to content</a><header class="sticky top-0 z-40 w-full border-b border-gold/20 bg-void/80 backdrop-blur"><nav class="mx-auto flex max-w-5xl items-center justify-between px-6 py-4"><a href="/en" class="flex items-center gap-2.5 font-display text-lg tracking-wide text-gold"><span class="logo-mark " aria-hidden="true" data-astro-cid-f7espo7c><img src="/images/logo.png" alt="" width="34" height="34" data-astro-cid-f7espo7c></span>Yvan Bonci</a><!-- Desktop links --><ul class="hidden items-center gap-8 font-body text-sm sm:flex"><li><a href="/en" class="link-underline text-mist transition-colors hover:text-gold aria-[current=page]:text-gold focus-visible:outline-hidden focus-visible:text-gold">Home</a></li><li><a href="/en/projects" aria-current="page" class="link-underline text-mist transition-colors hover:text-gold aria-[current=page]:text-gold focus-visible:outline-hidden focus-visible:text-gold">Projects</a></li><li><a href="/en/blog" class="link-underline text-mist transition-colors hover:text-gold aria-[current=page]:text-gold focus-visible:outline-hidden focus-visible:text-gold">Blog</a></li><li><a href="/en#contact" class="link-underline text-mist transition-colors hover:text-gold aria-[current=page]:text-gold focus-visible:outline-hidden focus-visible:text-gold">Contact</a></li><li><a href="/projects/percorso-scuolabus/" hreflang="it" aria-label="Switch to Italian" title="Switch to Italian" class="rounded border border-gold/40 px-2 py-1 font-display text-xs tracking-wider text-gold/80 transition-colors hover:border-gold hover:text-gold focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-gold">IT</a></li></ul><!-- Mobile hamburger --><button id="nav-toggle" type="button" class="sm:hidden text-gold focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-gold rounded p-1" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></button></nav></header><!-- Mobile full-screen menu — kept outside <header> so its `fixed inset-0`
+     resolves against the viewport, not the header's backdrop-filter box. --><div id="mobile-menu" class="invisible fixed inset-0 z-50 flex flex-col items-center justify-center gap-10 bg-void/95 opacity-0 backdrop-blur-md transition-opacity duration-300 sm:hidden" aria-hidden="true"><button id="nav-close" type="button" class="absolute right-5 top-5 text-gold focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-gold rounded p-1" aria-label="Close menu"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"></path></svg></button><ul class="flex flex-col items-center gap-8 font-display text-2xl"><li><a href="/en" class="link-underline text-mist transition-colors hover:text-gold aria-[current=page]:text-gold focus-visible:outline-hidden focus-visible:text-gold">Home</a></li><li><a href="/en/projects" aria-current="page" class="link-underline text-mist transition-colors hover:text-gold aria-[current=page]:text-gold focus-visible:outline-hidden focus-visible:text-gold">Projects</a></li><li><a href="/en/blog" class="link-underline text-mist transition-colors hover:text-gold aria-[current=page]:text-gold focus-visible:outline-hidden focus-visible:text-gold">Blog</a></li><li><a href="/en#contact" class="link-underline text-mist transition-colors hover:text-gold aria-[current=page]:text-gold focus-visible:outline-hidden focus-visible:text-gold">Contact</a></li><li><a href="/projects/percorso-scuolabus/" hreflang="it" aria-label="Switch to Italian" class="rounded border border-gold/40 px-4 py-1.5 text-base tracking-wider text-gold/80 transition-colors hover:border-gold hover:text-gold focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-gold">IT</a></li></ul></div><script type="module">function e(){let e=document.getElementById(`nav-toggle`),t=document.getElementById(`nav-close`),n=document.getElementById(`mobile-menu`);if(!e||!n)return;let r=()=>{n.classList.remove(`invisible`,`opacity-0`),n.setAttribute(`aria-hidden`,`false`),e.setAttribute(`aria-expanded`,`true`),document.body.style.overflow=`hidden`},i=()=>{n.classList.add(`invisible`,`opacity-0`),n.setAttribute(`aria-hidden`,`true`),e.setAttribute(`aria-expanded`,`false`),document.body.style.overflow=``};e.addEventListener(`click`,r),t?.addEventListener(`click`,i),n.querySelectorAll(`a`).forEach(e=>e.addEventListener(`click`,i)),document.addEventListener(`keydown`,e=>{e.key===`Escape`&&i()})}document.addEventListener(`astro:page-load`,e);</script><main id="main"><article class="mx-auto max-w-3xl px-6 py-16"><a href="/en/projects" class="link-underline mb-8 inline-block font-body text-sm text-gold/70 hover:text-gold">← All projects</a><h1 data-astro-transition-scope="astro-dxhjaawt-1" class="font-display text-4xl text-gold sm:text-5xl">Percorso Scuolabus</h1><p class="mt-4 font-body text-lg text-mist">You load the list of children from Excel or CSV, and the app finds the addresses on the map, works out the morning and afternoon runs across several buses and prepares the driver&#39;s route sheet. It takes into account seats, wheelchairs, the on-board assistant and school hours. Everything runs in the browser, offline too: no server, no account, and the children&#39;s names never leave the computer. The online site is an example to try out; the code is open source and anyone can host it themselves.</p><div class="mt-6 flex flex-wrap gap-2"><span class="inline-flex items-center gap-2 rounded border border-gold/20 bg-stone px-3 py-1.5 font-body text-sm text-mist"><span class="h-1.5 w-1.5 rotate-45 bg-gold/70" aria-hidden="true"></span>Astro</span><span class="inline-flex items-center gap-2 rounded border border-gold/20 bg-stone px-3 py-1.5 font-body text-sm text-mist"><span class="h-1.5 w-1.5 rotate-45 bg-gold/70" aria-hidden="true"></span>React</span><span class="inline-flex items-center gap-2 rounded border border-gold/20 bg-stone px-3 py-1.5 font-body text-sm text-mist"><span class="h-1.5 w-1.5 rotate-45 bg-gold/70" aria-hidden="true"></span>TypeScript</span><span class="inline-flex items-center gap-2 rounded border border-gold/20 bg-stone px-3 py-1.5 font-body text-sm text-mist"><span class="h-1.5 w-1.5 rotate-45 bg-gold/70" aria-hidden="true"></span>MapLibre GL JS</span><span class="inline-flex items-center gap-2 rounded border border-gold/20 bg-stone px-3 py-1.5 font-body text-sm text-mist"><span class="h-1.5 w-1.5 rotate-45 bg-gold/70" aria-hidden="true"></span>PMTiles</span><span class="inline-flex items-center gap-2 rounded border border-gold/20 bg-stone px-3 py-1.5 font-body text-sm text-mist"><span class="h-1.5 w-1.5 rotate-45 bg-gold/70" aria-hidden="true"></span>OpenStreetMap</span><span class="inline-flex items-center gap-2 rounded border border-gold/20 bg-stone px-3 py-1.5 font-body text-sm text-mist"><span class="h-1.5 w-1.5 rotate-45 bg-gold/70" aria-hidden="true"></span>SQLite (WASM)</span><span class="inline-flex items-center gap-2 rounded border border-gold/20 bg-stone px-3 py-1.5 font-body text-sm text-mist"><span class="h-1.5 w-1.5 rotate-45 bg-gold/70" aria-hidden="true"></span>SheetJS</span><span class="inline-flex items-center gap-2 rounded border border-gold/20 bg-stone px-3 py-1.5 font-body text-sm text-mist"><span class="h-1.5 w-1.5 rotate-45 bg-gold/70" aria-hidden="true"></span>Web Worker</span><span class="inline-flex items-center gap-2 rounded border border-gold/20 bg-stone px-3 py-1.5 font-body text-sm text-mist"><span class="h-1.5 w-1.5 rotate-45 bg-gold/70" aria-hidden="true"></span>PWA</span><span class="inline-flex items-center gap-2 rounded border border-gold/20 bg-stone px-3 py-1.5 font-body text-sm text-mist"><span class="h-1.5 w-1.5 rotate-45 bg-gold/70" aria-hidden="true"></span>Vitest</span><span class="inline-flex items-center gap-2 rounded border border-gold/20 bg-stone px-3 py-1.5 font-body text-sm text-mist"><span class="h-1.5 w-1.5 rotate-45 bg-gold/70" aria-hidden="true"></span>Playwright</span></div><div class="mt-8 flex flex-wrap gap-4"><a href="https://xyvanb.github.io/percorso-scuolabus/" target="_blank" rel="noopener noreferrer" class="bracket-card inline-flex items-center gap-2 bg-gold/10 px-6 py-3 font-body text-sm text-gold transition-colors hover:bg-gold/20 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-gold">Visit the site <span aria-hidden="true">↗</span></a><a href="https://github.com/xYvanB/percorso-scuolabus" target="_blank" rel="noopener noreferrer" class="bracket-card inline-flex items-center gap-2 px-6 py-3 font-body text-sm transition-colors focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-gold text-mist hover:text-gold">Go to the repo <span aria-hidden="true">↗</span></a></div><img data-astro-transition-scope="astro-y7cd7uxa-2" src="/images/projects/percorso-scuolabus/home.png" alt="Screenshot of Percorso Scuolabus" class="mt-12 w-full rounded border border-gold/15"><section class="bracket-card-4 mt-12 p-8"><h2 class="mb-3 font-display text-xl text-gold">Challenge I solved</h2><p class="font-body leading-relaxed text-mist/90">Children&#39;s names and addresses are data I didn&#39;t want passing through any server, but looking up an address and working out a route usually means querying an external service. I moved everything into the browser: OpenStreetMap house numbers live in a SQLite database running in WebAssembly, and the roads are read from the same files as the map to build the graph used for distances and times. The routes are computed in a Web Worker, so the page never freezes.</p></section><!-- Long-form markdown body, if present --><div class="prose-portfolio mt-12 font-body leading-relaxed text-mist/90"><h2 id="why-i-built-it">Why I built it</h2>
+<p>I created Percorso Scuolabus (“school bus route”) to help my local council
+plan its school bus routes. Today the job takes a lot of time: addresses,
+seats on each bus and school hours all have to fit together. The site cuts
+that time drastically: you start from the list of children and end up with a
+route sheet ready to print.</p>
+<h2 id="an-example-site-you-can-also-host-yourself">An example site you can also host yourself</h2>
+<p>The one <a href="https://xyvanb.github.io/percorso-scuolabus/">online</a> is an <strong>example
+site</strong>: it’s there to try the app, which provides sample files with made-up
+children, and it covers the areas of Neviano degli Arduini and Traversetolo,
+in Italy. The interface is in Italian.</p>
+<p>Anyone who wants to use it for real can <strong>host it themselves</strong>. The build
+produces only static files, so any web hosting will do, with no database or
+backend to maintain. Adding another municipality doesn’t require touching the
+code: the included scripts generate the map and the address index. The
+instructions are in the README of the
+<a href="https://github.com/xYvanB/percorso-scuolabus">repository</a>; the code is open
+source under the EUPL-1.2 license.</p>
+<h2 id="how-it-works">How it works</h2>
+<ul>
+<li><strong>Import</strong>: load an Excel or CSV file. Columns are recognized automatically
+and errors are reported row by row.</li>
+<li><strong>Addresses</strong>: each address is looked up among OpenStreetMap house numbers.
+When a match is uncertain the app asks for confirmation, and a point can
+always be placed on the map by hand.</li>
+<li><strong>School and buses</strong>: seats, wheelchair spaces, assistant and depot for each
+bus, school start and end times, maximum time on board.</li>
+<li><strong>Routes</strong>: the app first tries to use as few buses as possible, then to
+reduce distance or time. A stop can be moved to another bus and locked
+before recalculating; if a child is left out, the reason is shown.</li>
+<li><strong>Print and export</strong>: an A4 route sheet for each bus and direction, an Excel
+file, and a scenario to reopen later, password-protected if you like.</li>
+</ul>
+<p>Routes are computed with a heuristic: they are a good starting proposal, not a
+guaranteed optimum, which is why they can be adjusted by hand.</p>
+<h2 id="screenshots">Screenshots</h2>
+<p>The screenshots use the sample file with 40 made-up children.</p>
+<p><img src="/images/projects/percorso-scuolabus/import.webp" alt="Loading the file">
+<em>Import: an Excel or CSV file, with columns recognized automatically.</em></p>
+<p><img src="/images/projects/percorso-scuolabus/addresses.webp" alt="The addresses found">
+<em>Addresses: each one shows how reliable the match is.</em></p>
+<p><img src="/images/projects/percorso-scuolabus/config.webp" alt="School and bus settings">
+<em>School and buses: location, seats, wheelchair spaces and depot for each bus.</em></p>
+<p><img src="/images/projects/percorso-scuolabus/routes.webp" alt="The computed routes">
+<em>The result: 40 children on two buses, nobody left out.</em></p>
+<p><img src="/images/projects/percorso-scuolabus/stops.webp" alt="The stops of one bus">
+<em>The stops: time, leg and time on board, with the option to move them to another bus.</em></p>
+<p><img src="/images/projects/percorso-scuolabus/sheet.webp" alt="The route sheet">
+<em>The route sheet to print for the driver.</em></p>
+<h2 id="tech-stack">Tech stack</h2>
+<p>The site is generated with <strong>Astro</strong> as static output, and the app is a single
+<strong>React</strong> island written in <strong>TypeScript</strong>. The map uses <strong>MapLibre GL JS</strong>
+with <strong>PMTiles</strong> files derived from OpenStreetMap; address lookup goes through
+<strong>SQLite</strong> compiled to WebAssembly, with full-text search, and Excel files are
+read and written with <strong>SheetJS</strong>. A service worker stores map and addresses
+for offline use. Tests are written with <strong>Vitest</strong> and <strong>Playwright</strong>, and the
+example site is published on GitHub Pages with GitHub Actions.</p>
+</div></article></main><footer class="mt-24 border-t border-gold/20"><div class="mx-auto flex max-w-5xl flex-col items-center gap-2 px-6 py-10 text-center font-body text-sm text-faded"><p>&copy; 2026 Yvan Bonci. Built with Astro.</p></div></footer></body></html><script type="module" src="/_astro/ProjectLayout.astro_astro_type_script_index_0_lang.BxkjvisS.js"></script>
